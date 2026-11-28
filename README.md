@@ -3,8 +3,9 @@
 What AI training platforms list as hourly pay for their open roles (rating model answers, writing expert examples,
 checking code, medical and legal review), by platform and by field. Monthly editions, measured from public job posts.
 
-Published by [AI Work Central](https://aiworkcentral.com), which reads the public job lists of 22 AI training platforms
-once a day. The page with charts, the method and the full notes: **https://aiworkcentral.com/pay-index**
+Published by [AI Work Central](https://aiworkcentral.com), which reads the public job lists of most of the AI training
+platforms it covers once a day and adds a few roles of Alignerr and Turing by hand. The platforms of each edition are
+listed on the page. The page with charts, the method and the full notes: **https://aiworkcentral.com/pay-index**
 
 The median listed hourly rate of each edition, with the number of rates behind it, is the `all` line of `pay-index.csv`; the page shows the same figures.
 
