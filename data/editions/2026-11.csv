@@ -1,0 +1,93 @@
+edition,as_of,section,name,field,open_roles,hourly_usd_rates,p25_usd,median_usd,p75_usd
+2026-11,2026-11-30,all,All platforms,,2323,1216,21.6,41.25,80.62
+2026-11,2026-11-30,platform,micro1,,363,352,40.0,70.0,97.5
+2026-11,2026-11-30,platform,xAI,,20,20,40.0,55.0,60.0
+2026-11,2026-11-30,platform,Mindrift,,16,0,,,
+2026-11,2026-11-30,platform,Welocalize,,332,126,6.0,17.01,26.55
+2026-11,2026-11-30,platform,Meridial,,569,54,20.0,23.25,60.0
+2026-11,2026-11-30,platform,Innodata,,29,28,15.0,15.0,20.25
+2026-11,2026-11-30,platform,RWS TrainAI,,138,126,8.0,16.35,20.25
+2026-11,2026-11-30,platform,SME Careers,,269,269,25.0,50.0,75.0
+2026-11,2026-11-30,platform,Handshake AI,,3,3,,,
+2026-11,2026-11-30,platform,Remotasks,,3,2,,,
+2026-11,2026-11-30,platform,Scale AI,,7,1,,,
+2026-11,2026-11-30,platform,TSMG,,148,0,,,
+2026-11,2026-11-30,platform,Weekday,,139,122,75.0,85.0,110.0
+2026-11,2026-11-30,platform,Anyone AI,,55,51,40.0,55.0,63.75
+2026-11,2026-11-30,platform,10x Team,,104,0,,,
+2026-11,2026-11-30,platform,Volga,,8,8,8.62,10.5,17.12
+2026-11,2026-11-30,platform,OneForma,,21,5,9.2,10.0,20.0
+2026-11,2026-11-30,platform,iMerit,,23,0,,,
+2026-11,2026-11-30,platform,Rise Data Labs,,74,48,32.5,35.0,75.0
+2026-11,2026-11-30,platform,Turing,,2,1,,,
+2026-11,2026-11-30,field,Languages,,1104,379,10.0,20.25,30.0
+2026-11,2026-11-30,field,Generalist,,317,206,21.6,45.0,77.5
+2026-11,2026-11-30,field,STEM,,303,201,35.0,70.0,100.0
+2026-11,2026-11-30,field,Coding,,211,137,55.0,65.0,85.0
+2026-11,2026-11-30,field,Medicine,,125,97,65.0,92.5,125.0
+2026-11,2026-11-30,field,Finance,,96,64,65.0,90.0,107.5
+2026-11,2026-11-30,field,Law,,97,81,55.0,82.5,115.0
+2026-11,2026-11-30,field,Writing,,33,18,50.0,56.25,65.0
+2026-11,2026-11-30,field,Trades,,21,18,40.0,40.0,40.0
+2026-11,2026-11-30,field,Robotics,,16,15,6.0,12.5,15.5
+2026-11,2026-11-30,open_to_eu,yes,,1107,545,30.0,60.0,90.0
+2026-11,2026-11-30,open_to_eu,no,,1204,668,20.0,32.5,72.5
+2026-11,2026-11-30,open_to_eu,unknown,,12,3,53.25,90.0,90.0
+2026-11,2026-11-30,platform_field,Anyone AI,Coding,17,16,62.5,62.5,65.0
+2026-11,2026-11-30,platform_field,Anyone AI,Finance,9,9,115.0,115.0,115.0
+2026-11,2026-11-30,platform_field,Anyone AI,STEM,22,21,40.0,40.0,45.0
+2026-11,2026-11-30,platform_field,Innodata,Generalist,18,18,15.0,15.0,15.0
+2026-11,2026-11-30,platform_field,Innodata,Languages,8,7,16.25,20.0,22.5
+2026-11,2026-11-30,platform_field,Meridial,Coding,52,14,48.75,60.0,60.0
+2026-11,2026-11-30,platform_field,Meridial,Generalist,37,13,20.0,20.0,20.0
+2026-11,2026-11-30,platform_field,Meridial,Languages,341,11,20.41,20.82,22.25
+2026-11,2026-11-30,platform_field,Meridial,Law,6,5,62.5,62.5,62.5
+2026-11,2026-11-30,platform_field,Meridial,STEM,95,5,19.0,20.0,24.0
+2026-11,2026-11-30,platform_field,micro1,Coding,29,28,71.25,85.0,90.0
+2026-11,2026-11-30,platform_field,micro1,Finance,26,26,46.25,72.5,90.0
+2026-11,2026-11-30,platform_field,micro1,Generalist,105,95,34.0,57.5,77.5
+2026-11,2026-11-30,platform_field,micro1,Languages,25,25,30.0,30.5,32.5
+2026-11,2026-11-30,platform_field,micro1,Law,42,42,71.25,93.75,125.0
+2026-11,2026-11-30,platform_field,micro1,Medicine,46,46,60.0,95.0,125.0
+2026-11,2026-11-30,platform_field,micro1,Robotics,13,13,6.0,14.0,16.5
+2026-11,2026-11-30,platform_field,micro1,STEM,60,60,70.0,90.0,123.12
+2026-11,2026-11-30,platform_field,micro1,Trades,14,14,40.0,40.0,40.0
+2026-11,2026-11-30,platform_field,Rise Data Labs,Coding,23,11,30.0,35.0,35.0
+2026-11,2026-11-30,platform_field,Rise Data Labs,Finance,5,5,150.0,150.0,150.0
+2026-11,2026-11-30,platform_field,Rise Data Labs,Languages,16,5,30.0,32.5,32.5
+2026-11,2026-11-30,platform_field,Rise Data Labs,STEM,19,18,32.5,35.0,35.0
+2026-11,2026-11-30,platform_field,RWS TrainAI,Generalist,9,7,21.6,21.6,24.0
+2026-11,2026-11-30,platform_field,RWS TrainAI,Languages,116,106,8.0,15.0,19.0
+2026-11,2026-11-30,platform_field,RWS TrainAI,Law,10,10,19.24,20.93,23.96
+2026-11,2026-11-30,platform_field,SME Careers,Coding,42,42,50.0,65.0,70.0
+2026-11,2026-11-30,platform_field,SME Careers,Finance,9,9,80.0,90.0,90.0
+2026-11,2026-11-30,platform_field,SME Careers,Generalist,28,28,18.75,20.0,57.5
+2026-11,2026-11-30,platform_field,SME Careers,Languages,94,94,25.0,30.0,40.0
+2026-11,2026-11-30,platform_field,SME Careers,Law,8,8,98.75,112.5,120.0
+2026-11,2026-11-30,platform_field,SME Careers,Medicine,14,14,72.5,90.0,100.0
+2026-11,2026-11-30,platform_field,SME Careers,STEM,66,66,25.0,70.0,100.0
+2026-11,2026-11-30,platform_field,SME Careers,Writing,7,7,60.0,65.0,65.0
+2026-11,2026-11-30,platform_field,Volga,Languages,5,5,6.0,9.5,10.0
+2026-11,2026-11-30,platform_field,Weekday,Coding,25,18,80.0,90.0,115.0
+2026-11,2026-11-30,platform_field,Weekday,Finance,15,14,85.0,95.0,100.0
+2026-11,2026-11-30,platform_field,Weekday,Generalist,31,30,65.62,85.0,95.0
+2026-11,2026-11-30,platform_field,Weekday,Law,12,10,80.62,82.5,101.25
+2026-11,2026-11-30,platform_field,Weekday,Medicine,28,27,85.0,150.0,200.0
+2026-11,2026-11-30,platform_field,Weekday,STEM,25,21,30.0,80.0,105.0
+2026-11,2026-11-30,platform_field,Welocalize,Coding,6,6,70.75,76.5,81.88
+2026-11,2026-11-30,platform_field,Welocalize,Languages,309,114,6.0,16.12,24.0
+2026-11,2026-11-30,platform_field,xAI,Languages,9,9,40.0,40.0,40.0
+2026-11,2026-11-30,platform_field,xAI,STEM,6,6,60.0,60.0,60.0
+2026-11,2026-11-30,language,English,,1807,1147,22.98,45.0,85.0
+2026-11,2026-11-30,language,Portuguese,,65,21,21.6,23.0,30.0
+2026-11,2026-11-30,language,Chinese,,64,32,16.09,20.0,36.25
+2026-11,2026-11-30,language,Spanish,,62,25,12.0,21.9,35.0
+2026-11,2026-11-30,language,French,,58,21,18.0,23.0,30.5
+2026-11,2026-11-30,language,German,,46,14,21.0,28.33,44.12
+2026-11,2026-11-30,language,Arabic,,44,10,8.38,13.0,15.0
+2026-11,2026-11-30,language,Japanese,,37,12,23.25,31.25,51.25
+2026-11,2026-11-30,platform_type,Mostly specialist roles,,928,847,35.0,65.0,92.5
+2026-11,2026-11-30,platform_type,Mostly language roles,,1239,319,8.0,19.0,24.0
+2026-11,2026-11-30,platform_type,Mixed,,156,50,15.0,22.5,40.0
+2026-11,2026-11-30,headline,"Specialist fields, excluding Meridial",,650,552,50.0,75.0,100.0
+2026-11,2026-11-30,headline,"Generalist field, excluding Meridial",,280,193,23.0,45.0,77.5
