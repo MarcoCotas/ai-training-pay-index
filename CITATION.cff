@@ -8,6 +8,7 @@ authors:
 url: "https://aiworkcentral.com/pay-index"
 repository-code: "https://github.com/MarcoCotas/ai-training-pay-index"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24636241"
 keywords:
   - AI training
   - data annotation

@@ -7,6 +7,8 @@ Published by [AI Work Central](https://aiworkcentral.com), which reads the publi
 platforms it covers once a day and adds a few roles of Alignerr and Turing by hand. The platforms of each edition are
 listed on the page. The page with charts, the method and the full notes: **https://aiworkcentral.com/pay-index**
 
+Archived with a DOI on Zenodo (all editions, always the latest version): https://doi.org/10.5281/zenodo.24636241 . November 2026 edition: https://doi.org/10.5281/zenodo.25053062
+
 The median listed hourly rate of each edition, with the number of rates behind it, is the `all` line of `pay-index.csv`; the page shows the same figures.
 
 ## Files
